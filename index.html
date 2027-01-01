@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NFC The Pizza Expert: design demo (unapproved)</title><meta name="robots" content="noindex">
+<meta name="description" content="Build your pizza, take off what you don't like and send the order to NFC in Taxila, Basti or Attock.">
+<meta name="theme-color" content="#a30d0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ccircle cx='5' cy='5' r='5' fill='%23a30d0f'/%3E%3C/svg%3E">
+<link rel="preload" as="fetch" href="./film/000.webp" crossorigin>
+  <script type="module" crossorigin src="./assets/index-Bg15mkqh.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-XFoV_AEh.css">
+</head>
+<body>
+<a class="skip" href="#build">Skip to ordering</a>
+<header class="top">
+  <a class="brand" href="#top"><img src="./img/logo.webp" width="44" height="44" alt=""><span>NFC <small>The Pizza Expert</small></span></a>
+  <nav aria-label="Main"><a href="#build">Build a pizza</a><a href="#menu">Menu</a><a href="#branches">Branches</a></nav>
+</header>
+<main id="top">
+<section class="film" aria-label="Introduction">
+  <div class="stage">
+    <div class="reel"><canvas id="reel" width="720" height="900" role="img" aria-label="An NFC Special pizza that lifts apart into its layers, comes back together, then has a slice pulled out"></canvas>
+      <ul class="parts" aria-hidden="true">
+        <li class="r" style="--y:15%"><b>Sweet corn</b></li>
+        <li class="l" style="--y:23%"><b>Jalapeño, olives</b></li>
+        <li class="r" style="--y:31%"><b>Onion, tomato</b></li>
+        <li class="l" style="--y:39%"><b>Chicken, mushrooms, sausage</b></li>
+        <li class="r" style="--y:51%"><b>Cheese</b></li>
+        <li class="l" style="--y:61%"><b>Tomato sauce</b></li>
+        <li class="r" style="--y:73%"><b>The crust</b></li>
+      </ul>
+    </div>
+    <div class="say s1"><h1>Pizza, exactly how you asked.</h1><p>Take off what you don’t like. The branch gets your order word for word.</p><p class="go"><a class="btn" href="#build">Build your pizza</a><a class="lnk" href="#menu">See the full menu</a></p></div>
+    <div class="say s2"><h2>The NFC Special, in pieces.</h2></div>
+    <div class="say s3"><h2>Go on, take it.</h2><p>NFC Special from Rs 1,499.</p><p class="go"><a class="btn" href="#build">Make it yours</a></p></div>
+  </div>
+</section>
+
+<section class="build" id="build">
+  <div class="plate">
+    <canvas id="pie" width="1000" height="1000" role="img" aria-label="Your pizza"></canvas>
+    <div class="tip" id="tip" aria-hidden="true"></div>
+    <div class="toast" id="toast" role="status"></div>
+  </div>
+  <div class="ctl">
+    <h2>Don’t like it? Tap it off.</h2>
+    <p class="hint">Touch any topping on the pizza and it’s gone, from the pizza and from your ticket.</p>
+    <h3 id="lp">Pizza</h3>
+    <div class="names" id="names" role="radiogroup" aria-labelledby="lp"></div>
+    <div class="halves" id="halves" hidden></div>
+    <h3 id="lt">Toppings</h3>
+    <div class="tops" id="tops" role="group" aria-labelledby="lt"></div>
+    <h3 id="ls">Size</h3>
+    <div class="sizes" id="sizes" role="radiogroup" aria-labelledby="ls"></div>
+    <label class="note">Anything else for the kitchen?<input id="note" maxlength="90" placeholder="Well done, cut in 8" autocomplete="off"></label>
+    <div class="add"><p class="sum" id="sum" aria-live="polite"></p><button class="btn red" id="add">Add to order</button></div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <h2>Everything else on the menu</h2>
+  <nav class="tabs" id="tabs" aria-label="Menu sections"></nav>
+  <div id="list"></div>
+</section>
+
+<section class="branches" id="branches">
+  <div class="pic"><img src="./img/front.webp" width="1000" height="1200" loading="lazy" alt="The lit NFC The Pizza Expert sign above the shop at night"></div>
+  <div class="bl"><h2>Three branches. Pick the closest.</h2><div id="bl"></div></div>
+</section>
+</main>
+<footer><p>NFC The Pizza Expert. Menu and prices from the printed menu. Prices may change by branch.</p></footer>
+
+<button class="bar" id="bar" hidden><span id="barn"></span><span id="bart"></span></button>
+
+<dialog id="ticket" aria-labelledby="th">
+  <form class="slip" id="slip" method="dialog">
+    <button class="x" type="button" id="close" aria-label="Close order">Close</button>
+    <h2 id="th">Your order</h2>
+    <div id="lines"></div>
+    <p class="tot"><span>Total</span><span id="tot"></span></p>
+    <fieldset id="fb"><legend>Which branch?</legend></fieldset>
+    <fieldset class="two"><legend>How?</legend>
+      <label><input type="radio" name="how" value="Delivery" checked><span>Delivery</span></label>
+      <label><input type="radio" name="how" value="Pickup"><span>I’ll pick it up</span></label></fieldset>
+    <label>Name<input id="nm" autocomplete="name" required></label>
+    <label id="adl">Delivery address<input id="ad" autocomplete="street-address" required></label>
+    <p class="err" id="err" role="alert"></p>
+    <a class="btn red" id="send" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+    <p class="fine">WhatsApp opens with this ticket written out. The branch confirms delivery charges and time.</p>
+  </form>
+</dialog>
+</body>
+</html>
